@@ -101,6 +101,10 @@ a:hover {
     color: var(--text-primary);
 }
 
+.brand, .footer-brand {
+    color: var(--text-primary) !important;
+}
+
 img {
     max-width: 100%;
     height: auto;
