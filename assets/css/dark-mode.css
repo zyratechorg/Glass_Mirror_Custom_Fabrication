@@ -54,3 +54,9 @@ body.dark-mode .back-to-top:hover {
     background-color: var(--accent-premium);
     color: #ffffff;
 }
+
+/* Logo SVG icon: white in dark mode */
+body.dark-mode .brand svg,
+body.dark-mode .footer-brand svg {
+    color: #ffffff;
+}

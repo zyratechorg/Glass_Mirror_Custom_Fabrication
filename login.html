@@ -41,6 +41,8 @@
             letter-spacing: -0.5px;
             text-transform: uppercase;
         }
+        /* Logo SVG icon: black in light mode */
+        .auth-logo svg { color: #171A1C; }
         .auth-card h2 { margin-bottom: 0.5rem; font-size: 1.75rem; }
         .auth-card p.subtitle { color: var(--text-secondary); margin-bottom: 2rem; }
         .form-group { margin-bottom: 1.25rem; text-align: left; }
@@ -57,6 +59,8 @@
         body.dark-mode .auth-link { color: #4DB8CC; }
         body.dark-mode .auth-link:hover { color: #7CE0F2; text-decoration: underline; }
         body.dark-mode .auth-logo { color: #4DB8CC; }
+        /* Logo SVG icon: white in dark mode */
+        body.dark-mode .auth-logo svg { color: #ffffff; }
         
         .flex-between { display: flex; justify-content: space-between; align-items: center; }
         
